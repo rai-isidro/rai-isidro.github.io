@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raymond L. Isidro | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #fcfcfd; color: #2b3a4a; font-family: 'Inter', sans-serif; line-height: 1.7; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Header Section with Profile Picture styling */
+        header { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); color: #f8fafc; padding: 60px 20px 50px 20px; text-align: center; border-bottom: 5px solid #d97706; }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #d97706;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 { font-family: 'Orbitron', sans-serif; font-size: 2.2rem; font-weight: 900; letter-spacing: 2px; color: #f8fafc; margin-bottom: 15px; }
+        header p { font-size: 1.1rem; color: #cbd5e1; font-weight: 300; max-width: 600px; margin: 0 auto 25px auto; }
+        .resume-btn { display: inline-block; background-color: #d97706; color: white; padding: 12px 24px; font-weight: 600; border-radius: 4px; font-size: 0.9rem; transition: background 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .resume-btn:hover { background-color: #b45309; }
+        
+        nav { background-color: #0f172a; padding: 15px 0; position: sticky; top: 0; z-index: 1000; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.08); overflow-x: auto; white-space: nowrap; }
+        nav a { color: #94a3b8; margin: 0 15px; font-weight: 500; font-size: 0.85rem; letter-spacing: 1px; }
+        nav a:hover { color: #d97706; }
+        
+        .container { max-width: 950px; margin: 40px auto; padding: 0 20px; }
+        section { background: white; padding: 35px; margin-bottom: 35px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        h2 { font-family: 'Orbitron', sans-serif; color: #1e293b; font-size: 1.4rem; letter-spacing: 1px; margin-bottom: 25px; position: relative; padding-bottom: 8px; }
+        h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 40px; height: 3px; background-color: #d97706; }
+        .profile-text { color: #475569; text-align: justify; }
+        
+        .skills-container { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+        .skill-category { background: #f8fafc; padding: 25px; border-radius: 4px; border-top: 3px solid #475569; }
+        .skill-category.hospitality { border-top-color: #d97706; }
+        .skill-category h3 { font-family: 'Orbitron', sans-serif; font-size: 1.1rem; margin-bottom: 15px; color: #1e293b; }
+        .skill-category ul { list-style-type: none; }
+        .skill-category ul li { margin-bottom: 12px; position: relative; padding-left: 20px; font-size: 0.95rem; color: #475569; }
+        .skill-category ul li::before { content: "▪"; position: absolute; left: 0; color: #d97706; }
+        
+        .timeline { position: relative; padding-left: 20px; border-left: 1px solid #e2e8f0; }
+        .job-card { margin-bottom: 30px; position: relative; }
+        .job-card::before { content: ""; position: absolute; width: 8px; height: 8px; background-color: #d97706; border-radius: 50%; left: -25px; top: 9px; }
+        .job-title { font-size: 1.1rem; font-weight: 600; color: #0f172a; }
+        .job-company { color: #475569; font-weight: 500; font-size: 0.95rem; }
+        .job-date { font-size: 0.85rem; color: #94a3b8; margin-top: 2px; }
+        
+        .info-list { list-style: none; }
+        .info-list li { padding: 15px 0; border-bottom: 1px solid #f1f5f9; }
+        .info-list li:last-child { border-bottom: none; }
+        .info-title { font-weight: 600; color: #1e293b; }
+        .info-detail { color: #64748b; font-size: 0.9rem; margin-top: 2px; }
+        
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .contact-item { padding: 15px; background: #f8fafc; border-radius: 4px; font-size: 0.95rem; border: 1px solid #f1f5f9; }
+        footer { text-align: center; padding: 40px 20px; background: #0f172a; color: #64748b; font-size: 0.85rem; }
+        @media (max-width: 768px) { .skills-container, .contact-grid { grid-template-columns: 1fr; } header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Referencing your profile image file directly -->
+        <img src="969.jpg" alt="Raymond L. Isidro" class="profile-img">
+        <h1>RAYMOND L. ISIDRO</h1>
+        <p>Quality Assurance | AutoCAD Operator | Hospitality Professional</p>
+        <a href="Raymond-L.-Isidro-Resume.pdf" target="_blank" class="resume-btn">Download Full PDF Resume</a>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="about">
+            <h2>Profile Summary</h2>
+            <p class="profile-text">Versatile and hardworking professional with experience in quality assurance, AutoCAD drafting, food production, and customer service[span_0](start_span)[span_0](end_span). Currently working in QA, ensuring product quality and compliance with industry standards[span_1](start_span)[span_1](end_span). Former roles include AutoCAD Operator and Meat Production Staff, with a strong background in kitchen and hospitality services[span_2](start_span)[span_2](end_span). Adaptable, detail-oriented, and a reliable team player with a strong work ethic and diverse skill set across technical and service industries[span_3](start_span)[span_3](end_span).</p>
+        </section>
+
+        <section id="skills">
+            <h2>Core Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Technical & Drafting</h3>
+                    <ul>
+                        <li>Thorough knowledge of Drafting and Drawings[span_4](start_span)[span_4](end_span).</li>
+                        <li>Knowledge in 2D and 3D color rendering[span_5](start_span)[span_5](end_span).</li>
+                        <li>Proficient usage of CAD Software[span_6](start_span)[span_6](end_span).</li>
+                        <li>Computer Literate (Microsoft Office)[span_7](start_span)[span_7](end_span).</li>
+                    </ul>
+                </div>
+                <div class="skill-category hospitality">
+                    <h3>Hospitality & Service</h3>
+                    <ul>
+                        <li>Experienced in food preparation and meat processing[span_8](start_span)[span_8](end_span).</li>
+                        <li>Skilled in kitchen operations and grilling[span_9](start_span)[span_9](end_span).</li>
+                        <li>Strong customer service and waiting experience[span_10](start_span)[span_10](end_span).</li>
+                        <li>Team player with good communication skills[span_11](start_span)[span_11](end_span).</li>
+                        <li>Adaptable and quick to learn new tasks[span_12](start_span)[span_12](end_span).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <div class="timeline">
+                <div class="job-card">
+                    <div class="job-title">Quality Assurance (QA)</div>
+                    <div class="job-company">Ashton Technologies Corporation</div>
+                    <div class="job-date">Present[span_13](start_span)[span_13](end_span)</div>
+                </div>
+                <div class="job-card">
+                    <div class="job-title">AutoCAD Operator</div>
+                    <div class="job-company">IACS</div>
+                    <div class="job-date">October 2018 - May 2019[span_14](start_span)[span_14](end_span)</div>
+                </div>
+                <div class="job-card">
+                    <div class="job-title">Meat Production Staff</div>
+                    <div class="job-company">RST Sausage Kitchen, Quezon City</div>
+                    <div class="job-date">October 2016 - June 30, 2017[span_15](start_span)[span_15](end_span)</div>
+                </div>
+                <div class="job-card">
+                    <div class="job-title">Kitchen and Grill Staff</div>
+                    <div class="job-company">Kayan Restaurant, Kuwait City</div>
+                    <div class="job-date">December 18, 2013 - August 10, 2015[span_16](start_span)[span_16](end_span)</div>
+                </div>
+                <div class="job-card">
+                    <div class="job-title">Waiter</div>
+                    <div class="job-company">Chevron Company Kuwait, Kuwait City</div>
+                    <div class="job-date">May 13, 2009 - December 17, 2013[span_17](start_span)[span_17](end_span)</div>
+                </div>
+                <div class="job-card">
+                    <div class="job-title">Waiter</div>
+                    <div class="job-company">Kudu Co. for Catering and Feeding, Riyadh K.S.A</div>
+                    <div class="job-date">October 2004 - October 2006[span_18](start_span)[span_18](end_span)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education & Certifications</h2>
+            <ul class="info-list">
+                <li>
+                    <div class="info-title">Vocational Training - Microcadd[span_19](start_span)[span_19](end_span)</div>
+                    <div class="info-detail">ACAD 2018 with color Rendering (April 15 - June 17, 2018) | SM City North EDSA[span_20](start_span)[span_20](end_span)</div>
+                </li>
+                <li>
+                    <div class="info-title">Construction Occupational Safety & Health (COSH)[span_21](start_span)[span_21](end_span)</div>
+                    <div class="info-detail">Synerquest Management Consultant Services Inc., Quezon City[span_22](start_span)[span_22](end_span)</div>
+                </li>
+                <li>
+                    <div class="info-title">Basic F&B Stewarding Service Skills[span_23](start_span)[span_23](end_span)</div>
+                    <div class="info-detail">PMS Makati City, Philippines[span_24](start_span)[span_24](end_span)</div>
+                </li>
+                <li>
+                    <div class="info-title">Tertiary Education[span_25](start_span)[span_25](end_span)</div>
+                    <div class="info-detail">B.A. Architecture (2 years University level) | Far Eastern University, Manila[span_26](start_span)[span_26](end_span)</div>
+                </li>
+                <li>
+                    <div class="info-title">Secondary Education[span_27](start_span)[span_27](end_span)</div>
+                    <div class="info-detail">Ramon Magsaysay (Cubao) High School, Quezon City[span_28](start_span)[span_28](end_span)</div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>📞 Phone:</strong><br>09536039726[span_29](start_span)[span_29](end_span)
+                </div>
+                <div class="contact-item">
+                    <strong>✉️ Email:</strong><br><a href="mailto:rai09211981@gmail.com" style="color: #d97706; font-weight: 600;">rai09211981@gmail.com</a>[span_30](start_span)[span_30](end_span)
+                </div>
+                <div class="contact-item" style="grid-column: span 2;">
+                    <strong>📍 Address:</strong><br>Blk7 Lot26 Sto. Rosario St. Rep. Ave. Brgy. Holy Spirit, Quezon City, Philippines[span_31](start_span)[span_31](end_span)
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Raymond L. Isidro. Handcrafted personal portfolio.</p>
+    </footer>
+
+</body>
+</html>
